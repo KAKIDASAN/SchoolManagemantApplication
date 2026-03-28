@@ -1,0 +1,46 @@
+{
+  "query": "SELECT id, title FROM courses LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT id, title FROM courses LIMIT 10;",
+  "rows": [
+    {
+      "id": "1",
+      "title": "Full Stack Web Development"
+    },
+    {
+      "id": "2",
+      "title": "Python Programming"
+    },
+    {
+      "id": "3",
+      "title": "Data Science & ML"
+    },
+    {
+      "id": "4",
+      "title": "AutoCAD Mechanical"
+    },
+    {
+      "id": "5",
+      "title": "CATIA V5"
+    },
+    {
+      "id": "6",
+      "title": "AutoCAD Civil"
+    },
+    {
+      "id": "7",
+      "title": "3D Animation & VFX"
+    },
+    {
+      "id": "8",
+      "title": "Fashion Design Fundamentals"
+    },
+    {
+      "id": "9",
+      "title": "Embedded Systems"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\ttitle\n1\tFull Stack Web Development\n2\tPython Programming\n3\tData Science & ML\n4\tAutoCAD Mechanical\n5\tCATIA V5\n6\tAutoCAD Civil\n7\t3D Animation & VFX\n8\tFashion Design Fundamentals\n9\tEmbedded Systems\n",
+  "stderr": "",
+  "execution_time_ms": 1549
+}

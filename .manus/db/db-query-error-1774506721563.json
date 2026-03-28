@@ -1,0 +1,8 @@
+{
+  "query": "SELECT id, username, role, full_name, password_hash FROM admin_credentials;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT id, username, role, full_name, password_hash FROM admin_credentials;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'full_name' in 'field list'"
+  ]
+}

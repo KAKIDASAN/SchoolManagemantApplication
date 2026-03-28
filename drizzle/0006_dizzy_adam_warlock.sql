@@ -1,0 +1,1 @@
+ALTER TABLE `staff_members` ADD `staffType` enum('technical','management','administrative','support') DEFAULT 'administrative';

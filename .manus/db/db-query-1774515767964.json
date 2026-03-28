@@ -1,0 +1,66 @@
+{
+  "query": "SELECT id, username, role, referenceId, displayName FROM admin_credentials;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT id, username, role, referenceId, displayName FROM admin_credentials;",
+  "rows": [
+    {
+      "id": "1",
+      "username": "admin",
+      "role": "admin",
+      "referenceId": "NULL",
+      "displayName": "Administrator"
+    },
+    {
+      "id": "30001",
+      "username": "rajesh.teacher",
+      "role": "teacher",
+      "referenceId": "1",
+      "displayName": "Rajesh Verma"
+    },
+    {
+      "id": "30002",
+      "username": "sunita.teacher",
+      "role": "teacher",
+      "referenceId": "2",
+      "displayName": "Sunita Iyer"
+    },
+    {
+      "id": "30003",
+      "username": "rahul.student",
+      "role": "student",
+      "referenceId": "1",
+      "displayName": "Rahul Kumar"
+    },
+    {
+      "id": "30004",
+      "username": "priya.student",
+      "role": "student",
+      "referenceId": "2",
+      "displayName": "Priya Sharma"
+    },
+    {
+      "id": "30005",
+      "username": "teacher1",
+      "role": "teacher",
+      "referenceId": "1",
+      "displayName": "Demo Teacher"
+    },
+    {
+      "id": "30006",
+      "username": "student1",
+      "role": "student",
+      "referenceId": "1",
+      "displayName": "Demo Student"
+    },
+    {
+      "id": "60001",
+      "username": "staff1",
+      "role": "staff",
+      "referenceId": "1",
+      "displayName": "Priya Sharma"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tusername\trole\treferenceId\tdisplayName\n1\tadmin\tadmin\tNULL\tAdministrator\n30001\trajesh.teacher\tteacher\t1\tRajesh Verma\n30002\tsunita.teacher\tteacher\t2\tSunita Iyer\n30003\trahul.student\tstudent\t1\tRahul Kumar\n30004\tpriya.student\tstudent\t2\tPriya Sharma\n30005\tteacher1\tteacher\t1\tDemo Teacher\n30006\tstudent1\tstudent\t1\tDemo Student\n60001\tstaff1\tstaff\t1\tPriya Sharma\n",
+  "stderr": "",
+  "execution_time_ms": 1637
+}

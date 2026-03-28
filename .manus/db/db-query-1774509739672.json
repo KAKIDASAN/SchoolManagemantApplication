@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO admin_credentials (username, passwordHash, displayName, role, referenceId, isActive) VALUES ('staff1', '$2b$10$SpNSgPN4PLnrdLuR1/gX0.xT43y4fJi0EkWdQ8wDtqm1.Kn5oZQBq', 'Priya Sharma', 'staff', 1, 1);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute INSERT INTO admin_credentials (username, passwordHash, displayName, role, referenceId, isActive) VALUES ('staff1', '$2b$10$SpNSgPN4PLnrdLuR1/gX0.xT43y4fJi0EkWdQ8wDtqm1.Kn5oZQBq', 'Priya Sharma', 'staff', 1, 1);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1599
+}

@@ -1,0 +1,14 @@
+# Robots.txt for HI-TECH Academy
+# https://hitechacademy.org
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://hitechacademy.org/sitemap.xml
+
+# Crawl-delay (optional, for well-behaved bots)
+Crawl-delay: 1

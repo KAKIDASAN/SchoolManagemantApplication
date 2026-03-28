@@ -1,0 +1,16 @@
+{
+  "query": "SELECT id, username, displayName, isActive FROM admin_credentials;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT id, username, displayName, isActive FROM admin_credentials;",
+  "rows": [
+    {
+      "id": "1",
+      "username": "admin",
+      "displayName": "Administrator",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tusername\tdisplayName\tisActive\n1\tadmin\tAdministrator\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1574
+}

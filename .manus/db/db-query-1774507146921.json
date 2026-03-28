@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE admin_credentials SET passwordHash = '$2b$10$LnZlos.MVTtnYZ5w.Y7gW.pUpDddnEeYj6BoxGM4k9WrxPltilQGO', failedAttempts = 0, lockedUntil = NULL WHERE role = 'teacher';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute UPDATE admin_credentials SET passwordHash = '$2b$10$LnZlos.MVTtnYZ5w.Y7gW.pUpDddnEeYj6BoxGM4k9WrxPltilQGO', failedAttempts = 0, lockedUntil = NULL WHERE role = 'teacher';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1592
+}

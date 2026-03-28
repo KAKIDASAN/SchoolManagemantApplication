@@ -1,0 +1,19 @@
+{
+  "query": "SELECT COUNT(*) as cnt FROM attendance; SELECT COUNT(*) as cnt FROM staff_attendance;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT COUNT(*) as cnt FROM attendance; SELECT COUNT(*) as cnt FROM staff_attendance;",
+  "rows": [
+    {
+      "cnt": "1"
+    },
+    {
+      "cnt": "cnt"
+    },
+    {
+      "cnt": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "cnt\n1\ncnt\n0\n",
+  "stderr": "",
+  "execution_time_ms": 1773
+}

@@ -1,0 +1,8 @@
+{
+  "query": "INSERT INTO staff_members (first_name, last_name, email, phone, department, designation, staff_type, joining_date, is_active) VALUES ('Priya', 'Sharma', 'priya@hitech.edu', '+91 98765 11111', 'Administration', 'Office Manager', 'administrative', '2024-01-15', 1) ON DUPLICATE KEY UPDATE first_name=first_name;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute INSERT INTO staff_members (first_name, last_name, email, phone, department, designation, staff_type, joining_date, is_active) VALUES ('Priya', 'Sharma', 'priya@hitech.edu', '+91 98765 11111', 'Administration', 'Office Manager', 'administrative', '2024-01-15', 1) ON DUPLICATE KEY UPDATE first_name=first_name;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1054 (42S22) at line 1: Unknown column 'first_name' in 'field list'"
+  ]
+}

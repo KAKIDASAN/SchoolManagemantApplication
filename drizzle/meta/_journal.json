@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774335374316,
+      "tag": "0000_mixed_stepford_cuckoos",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774335672284,
+      "tag": "0001_cynical_eternals",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774374000771,
+      "tag": "0002_workable_maggott",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1774422509100,
+      "tag": "0003_orange_randall",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1774499073406,
+      "tag": "0004_windy_quasimodo",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1774508029134,
+      "tag": "0005_ancient_black_widow",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1774509790462,
+      "tag": "0006_dizzy_adam_warlock",
+      "breakpoints": true
+    }
+  ]
+}

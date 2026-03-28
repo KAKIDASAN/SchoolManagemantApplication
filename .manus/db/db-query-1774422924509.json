@@ -1,0 +1,50 @@
+{
+  "query": "SELECT id, username, role, referenceId, displayName, isActive FROM admin_credentials ORDER BY id",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3AaNYbXczkrCh3a.d1fbd0d30b2e --database E8rajRoARJ5BvQxkZGFcMe --execute SELECT id, username, role, referenceId, displayName, isActive FROM admin_credentials ORDER BY id",
+  "rows": [
+    {
+      "id": "1",
+      "username": "admin",
+      "role": "admin",
+      "referenceId": "NULL",
+      "displayName": "Administrator",
+      "isActive": "1"
+    },
+    {
+      "id": "30001",
+      "username": "rajesh.teacher",
+      "role": "teacher",
+      "referenceId": "1",
+      "displayName": "Rajesh Verma",
+      "isActive": "1"
+    },
+    {
+      "id": "30002",
+      "username": "sunita.teacher",
+      "role": "teacher",
+      "referenceId": "2",
+      "displayName": "Sunita Iyer",
+      "isActive": "1"
+    },
+    {
+      "id": "30003",
+      "username": "rahul.student",
+      "role": "student",
+      "referenceId": "1",
+      "displayName": "Rahul Kumar",
+      "isActive": "1"
+    },
+    {
+      "id": "30004",
+      "username": "priya.student",
+      "role": "student",
+      "referenceId": "2",
+      "displayName": "Priya Sharma",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tusername\trole\treferenceId\tdisplayName\tisActive\n1\tadmin\tadmin\tNULL\tAdministrator\t1\n30001\trajesh.teacher\tteacher\t1\tRajesh Verma\t1\n30002\tsunita.teacher\tteacher\t2\tSunita Iyer\t1\n30003\trahul.student\tstudent\t1\tRahul Kumar\t1\n30004\tpriya.student\tstudent\t2\tPriya Sharma\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1693
+}
